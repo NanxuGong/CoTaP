@@ -1,0 +1,24 @@
+{
+ "name": "rule_dme_oct",
+ "modalities": [
+  "OCT"
+ ],
+ "findings": [
+  "dme"
+ ],
+ "text": "Definition: Hard exudates = protein/lipid accumulation within the retina; a sign of current or previous macular edema (supports DR level >=2, and DME, but not a severity cr [aao_ppp_dr_2025].\nThresholds: ONL-ISM (oct_layer_segmentation): dme absent 0.022 to 0.055, dme present 0.036 to 0.073 (10-90% of training images); intraretinal fluid [ds_octdl_kulyabin2024]; diabetic macular edema (FMUE vote) [sa2_aao_dr_ppp_2025].\nCannot measure: one B-scan, no \u00b5m scale or norms: thickness (vs +2 SD), hole size, vitreous traction not measured.",
+ "sources": [
+  {
+   "id": "aao_ppp_dr_2025",
+   "citation": "Lim JI, Kim SJ, Bailey ST, Kovach JL, Vemulakonda GA, Ying GS, Flaxel CJ; AAO Preferred Practice Pattern Retina/Vitreous Committee. Diabetic Retinopathy Preferred Practice Pattern\u00ae. Ophthalmology"
+  },
+  {
+   "id": "ds_octdl_kulyabin2024",
+   "citation": ""
+  },
+  {
+   "id": "sa2_aao_dr_ppp_2025",
+   "citation": ""
+  }
+ ]
+}

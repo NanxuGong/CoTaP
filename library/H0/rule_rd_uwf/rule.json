@@ -1,0 +1,16 @@
+{
+ "name": "rule_rd_uwf",
+ "modalities": [
+  "UWF"
+ ],
+ "findings": [
+  "rd"
+ ],
+ "text": "Definition: RRD definition (AAO PPP glossary) [aao_ppp_pvd_breaks_lattice].\nThresholds: predicted (uwf_multi_disease): rd absent 0 to 0, rd present 1 to 1 (10-90% of training images); probability (uwf_multi_disease): rd absent 0.052 to 0.12, rd present 0.84 to 0.88 (10-90% of training images); Clinical RD: impairs field or extends >2 disc diameters posterior to the equator [aao_ppp_pvd_breaks_lattice]; retinal detachment (tool vote) [aao_ppp_pvd_breaks_lattice].\nCannot measure: Wide-field photography helps but does not replace ophthalmoscopy [aao_ppp_pvd_breaks_lattice].",
+ "sources": [
+  {
+   "id": "aao_ppp_pvd_breaks_lattice",
+   "citation": ""
+  }
+ ]
+}

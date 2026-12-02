@@ -1,0 +1,24 @@
+{
+ "name": "rule_vascular_other_cfp",
+ "modalities": [
+  "CFP"
+ ],
+ "findings": [
+  "vascular_other"
+ ],
+ "text": "Definition: MacTel Project Report 10 classification: key multimodal features are OCT hyper-reflectivity, pigment, and ellipsoid zone loss [sa2_mactel_report10_chew2023]; RFMiD definition of 'Shunt' (optociliary shunt vessels / prepapillary loops) [ds_rfmid_pachade2021].\nDifferentials: red lesions clustered in one quadrant: consider RVO before a hemorrhage-based level [nhs_desp_grading_definitions]; A cluster of haemorrhages/microaneurysms in one or more quadrants can indicate BRVO/hemi-RVO/CRVO and should be considered before grading severe; collaterals fr [nhs_desp_grading_definitions].",
+ "sources": [
+  {
+   "id": "sa2_mactel_report10_chew2023",
+   "citation": ""
+  },
+  {
+   "id": "ds_rfmid_pachade2021",
+   "citation": ""
+  },
+  {
+   "id": "nhs_desp_grading_definitions",
+   "citation": "NHS England. NHS Diabetic Eye Screening Programme: grading definitions for referable disease. GOV.UK guidance, first published 20 August 2024, last updated 4 December 2025."
+  }
+ ]
+}

@@ -1,0 +1,24 @@
+{
+ "name": "rule_macula_other_oct",
+ "modalities": [
+  "OCT"
+ ],
+ "findings": [
+  "macula_other"
+ ],
+ "text": "Definition: MacTel Project Report 10 classification: key multimodal features are OCT hyper-reflectivity, pigment, and ellipsoid zone loss [sa2_mactel_report10_chew2023]; IMI: myopic foveoschisis (myopic traction maculopathy) may show only slight retinal elevation on the fundus; OCT is essential and shows retinoschisis in multiple layers [sa2_imi_pm_ohnomatsui2021].\nDifferentials: lamellar hole, pseudohole, CME, CSC mimic a macular hole [sa2_aao_mh_ppp_2024].",
+ "sources": [
+  {
+   "id": "sa2_mactel_report10_chew2023",
+   "citation": ""
+  },
+  {
+   "id": "sa2_imi_pm_ohnomatsui2021",
+   "citation": ""
+  },
+  {
+   "id": "sa2_aao_mh_ppp_2024",
+   "citation": ""
+  }
+ ]
+}

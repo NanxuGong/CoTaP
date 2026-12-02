@@ -1,0 +1,20 @@
+{
+ "name": "rule_rvo_oct",
+ "modalities": [
+  "OCT"
+ ],
+ "findings": [
+  "rvo"
+ ],
+ "text": "Definition: Presentation is typically in one eye (fellow-eye RVO risk ~10% over 3 years after BRVO; ~1%/year CRVO) whereas DR progression is usually symmetrical between eye [aao_ppp_rvo_2026].\nThresholds: area ratios IRF (oct_fluid_segmentation): rvo absent 0 to 0.005, rvo present 0.013 to 0.064 (10-90% of training images); area ratios SRF (oct_fluid_segmentation): rvo absent 0 to 0.005, rvo present 0.007 to 0.058 (10-90% of training images).\nDifferentials: intraretinal cysts: DME, RVO, uveitis, after surgery [sa2_cme_rotsos2008].",
+ "sources": [
+  {
+   "id": "aao_ppp_rvo_2026",
+   "citation": "Kovach JL, Bailey ST, Kim SJ, Lim JI, Vemulakonda GA, Ying GS, Flaxel CJ; AAO Preferred Practice Pattern Retina/Vitreous Committee. Retinal Vein Occlusions Preferred Practice Pattern\u00ae. Ophthalmology"
+  },
+  {
+   "id": "sa2_cme_rotsos2008",
+   "citation": ""
+  }
+ ]
+}

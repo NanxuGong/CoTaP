@@ -1,0 +1,16 @@
+{
+ "name": "rule_rao_uwf",
+ "modalities": [
+  "UWF"
+ ],
+ "findings": [
+  "rao"
+ ],
+ "text": "Definition: Definition of CRAO and BRAO (AAO PPP) [aao_ppp_rao].\nThresholds: Cilioretinal sparing in 15-25% of eyes [aao_ppp_rao].\nDifferentials: CRAO: no intraretinal haemorrhages, normal vein calibre; RVO: diffuse haemorrhages, venous tortuosity and dilation [aao_ppp_rao]; Ophthalmic artery occlusion may lack a cherry-red spot [aao_ppp_rao].\nCannot measure: retinal artery occlusion.",
+ "sources": [
+  {
+   "id": "aao_ppp_rao",
+   "citation": ""
+  }
+ ]
+}

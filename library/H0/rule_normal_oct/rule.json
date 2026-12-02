@@ -1,0 +1,16 @@
+{
+ "name": "rule_normal_oct",
+ "modalities": [
+  "OCT"
+ ],
+ "findings": [
+  "normal"
+ ],
+ "text": "Definition: Normal foveal OCT shows the full retinal and choroidal layer structure [ds_octdl_kulyabin2024].",
+ "sources": [
+  {
+   "id": "ds_octdl_kulyabin2024",
+   "citation": ""
+  }
+ ]
+}

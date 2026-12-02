@@ -1,0 +1,20 @@
+{
+ "name": "rule_rvo_uwf",
+ "modalities": [
+  "UWF"
+ ],
+ "findings": [
+  "rvo"
+ ],
+ "text": "Definition: Presentation is typically in one eye (fellow-eye RVO risk ~10% over 3 years after BRVO; ~1%/year CRVO) whereas DR progression is usually symmetrical between eye [aao_ppp_rvo_2026].\nThresholds: probability (uwf_multi_disease): rvo absent 0.048 to 0.096, rvo present 0.09 to 0.81 (10-90% of training images); probability (uwf_disease_7class): rvo absent 0.081 to 0.73, rvo present 0.012 to 0.25 (10-90% of training images).\nDifferentials: DR and RVO votes together: hemorrhages clustered in one sector suggest RVO [nhs_desp_grading_definitions].",
+ "sources": [
+  {
+   "id": "aao_ppp_rvo_2026",
+   "citation": "Kovach JL, Bailey ST, Kim SJ, Lim JI, Vemulakonda GA, Ying GS, Flaxel CJ; AAO Preferred Practice Pattern Retina/Vitreous Committee. Retinal Vein Occlusions Preferred Practice Pattern\u00ae. Ophthalmology"
+  },
+  {
+   "id": "nhs_desp_grading_definitions",
+   "citation": "NHS England. NHS Diabetic Eye Screening Programme: grading definitions for referable disease. GOV.UK guidance, first published 20 August 2024, last updated 4 December 2025."
+  }
+ ]
+}

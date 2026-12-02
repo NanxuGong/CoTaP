@@ -1,0 +1,16 @@
+{
+ "name": "rule_coloboma_cfp",
+ "modalities": [
+  "CFP"
+ ],
+ "findings": [
+  "coloboma"
+ ],
+ "text": "Definition: IMI: patchy chorioretinal atrophy (category 3) = grayish-white, well-defined atrophy with sclera visible [sa2_imi_pm_ohnomatsui2021].\nThresholds: diffuse chorioretinal atrophy (category 2) [sa2_imi_pm_ohnomatsui2021]; patchy chorioretinal atrophy (category 3) [sa2_imi_pm_ohnomatsui2021].\nDifferentials: pigment clumps at the margin of myopic patchy atrophy can mimic RP pigment [sa2_imi_pm_ohnomatsui2021].\nCannot measure: refraction and axial length are unknown from a photo.",
+ "sources": [
+  {
+   "id": "sa2_imi_pm_ohnomatsui2021",
+   "citation": ""
+  }
+ ]
+}

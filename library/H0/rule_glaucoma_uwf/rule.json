@@ -1,0 +1,24 @@
+{
+ "name": "rule_glaucoma_uwf",
+ "modalities": [
+  "UWF"
+ ],
+ "findings": [
+  "glaucoma"
+ ],
+ "text": "Definition: POAG = irreversible disease causing optic nerve rim and RNFL loss with related VF defects (EGS) [gl_egs_tgg5_2021].\nThresholds: probability (uwf_multi_disease): glaucoma absent 0.07 to 0.25, glaucoma present 0.7 to 0.94 (10-90% of training images); predicted (uwf_multi_disease): glaucoma absent 0 to 0, glaucoma present 0.6 to 1 (10-90% of training images); glaucoma (tool vote) [gl_aao_poag_ppp2020].\nCannot measure: ISGEO: percentile vCDR / asymmetry cut-offs cannot be extrapolated across populations without data [gl_isgeo_foster2002].",
+ "sources": [
+  {
+   "id": "gl_egs_tgg5_2021",
+   "citation": ""
+  },
+  {
+   "id": "gl_aao_poag_ppp2020",
+   "citation": ""
+  },
+  {
+   "id": "gl_isgeo_foster2002",
+   "citation": ""
+  }
+ ]
+}

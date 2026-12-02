@@ -1,0 +1,24 @@
+{
+ "name": "rule_csc_cfp",
+ "modalities": [
+  "CFP"
+ ],
+ "findings": [
+  "csc"
+ ],
+ "text": "Definition: APVRS/AAPPO/ARI consensus: CSC = pachychoroid-driven disorder with neurosensory retinal and/or RPE detachment; multimodal imaging essential [sa2_csc_apvrs2025_abs].\nThresholds: classifier / CLIP vote cut p >= 0.3; central serous chorioretinopathy (tool vote) (vote_csc >= 0.3) [ds_rfmid_pachade2021].\nDifferentials: CSC and VKH both detach the retina serously; OCT septa / RPE folds favour VKH [ds_jsiec_cen2021].\nCannot measure: no micrometre scale and the macula is not localised: drusen size and position are unmeasured; age over 50.",
+ "sources": [
+  {
+   "id": "sa2_csc_apvrs2025_abs",
+   "citation": ""
+  },
+  {
+   "id": "ds_rfmid_pachade2021",
+   "citation": ""
+  },
+  {
+   "id": "ds_jsiec_cen2021",
+   "citation": ""
+  }
+ ]
+}

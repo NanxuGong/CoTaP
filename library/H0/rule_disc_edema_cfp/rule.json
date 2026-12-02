@@ -1,0 +1,24 @@
+{
+ "name": "rule_disc_edema_cfp",
+ "modalities": [
+  "CFP"
+ ],
+ "findings": [
+  "disc_edema"
+ ],
+ "text": "Definition: Papilloedema = bilateral disc swelling caused by raised ICP; can be asymmetric (4%) (EHF IIH guideline) [on_ehf_iih2018]; EHF figure example: Frisen grade 2 swelling = elevation of the disc margin 360 degrees with loss of the clear disc margin [on_ehf_iih2018].\nThresholds: classifier / CLIP vote cut p >= 0.3; optic disc edema (tool vote) (vote_disc_edema >= 0.3) [ds_rfmid_pachade2021].\nDifferentials: tilted discs and disc drusen can mimic disc edema on a photograph [on_multimodal_fossataro2026].",
+ "sources": [
+  {
+   "id": "on_ehf_iih2018",
+   "citation": ""
+  },
+  {
+   "id": "ds_rfmid_pachade2021",
+   "citation": ""
+  },
+  {
+   "id": "on_multimodal_fossataro2026",
+   "citation": ""
+  }
+ ]
+}

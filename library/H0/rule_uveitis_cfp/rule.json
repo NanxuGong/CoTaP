@@ -1,0 +1,28 @@
+{
+ "name": "rule_uveitis_cfp",
+ "modalities": [
+  "CFP"
+ ],
+ "findings": [
+  "uveitis"
+ ],
+ "text": "Definition: Ocular toxoplasmosis involves the posterior pole in 52% of SUN cases [inf_sun_toxo2021].\nThresholds: SUN Table 3 criterion 1 ('evidence of Harada disease'): serous RD plus multiloculated FA pattern and/or septae on OCT [inf_sun_vkh2021]; SUN: 'paucifocal' means fewer than 5 lesions [inf_sun_toxo2021].\nDifferentials: CSC and VKH both detach the retina serously; OCT septa / RPE folds favour VKH [ds_jsiec_cen2021]; myopic changes present: AMD excludes changes secondary to pathologic myopia [sa2_conan_spaide2020].\nCannot measure: uveitis / retinitis / VKH; age over 50.",
+ "sources": [
+  {
+   "id": "inf_sun_toxo2021",
+   "citation": ""
+  },
+  {
+   "id": "inf_sun_vkh2021",
+   "citation": ""
+  },
+  {
+   "id": "ds_jsiec_cen2021",
+   "citation": ""
+  },
+  {
+   "id": "sa2_conan_spaide2020",
+   "citation": ""
+  }
+ ]
+}

@@ -1,0 +1,20 @@
+{
+ "name": "rule_rvo_cfp",
+ "modalities": [
+  "CFP"
+ ],
+ "findings": [
+  "rvo"
+ ],
+ "text": "Definition: Presentation is typically in one eye (fellow-eye RVO risk ~10% over 3 years after BRVO; ~1%/year CRVO) whereas DR progression is usually symmetrical between eye [aao_ppp_rvo_2026].\nThresholds: red lesions clustered in one quadrant (hem_top_quadrant_area_share >= 0.8) [nhs_desp_grading_definitions]; vein occlusion (tool vote) (vote_rvo >= 0.3) [aao_ppp_rvo_2026]; classifier / CLIP vote cut p >= 0.3.\nDifferentials: RVO pattern: consider RVO before a DR grade; both can coexist [nhs_desp_grading_definitions].\nCannot measure: no uniform tortuosity definition; image quadrants are not venous territories.",
+ "sources": [
+  {
+   "id": "aao_ppp_rvo_2026",
+   "citation": "Kovach JL, Bailey ST, Kim SJ, Lim JI, Vemulakonda GA, Ying GS, Flaxel CJ; AAO Preferred Practice Pattern Retina/Vitreous Committee. Retinal Vein Occlusions Preferred Practice Pattern\u00ae. Ophthalmology"
+  },
+  {
+   "id": "nhs_desp_grading_definitions",
+   "citation": "NHS England. NHS Diabetic Eye Screening Programme: grading definitions for referable disease. GOV.UK guidance, first published 20 August 2024, last updated 4 December 2025."
+  }
+ ]
+}

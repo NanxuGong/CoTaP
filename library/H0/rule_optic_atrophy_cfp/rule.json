@@ -1,0 +1,28 @@
+{
+ "name": "rule_optic_atrophy_cfp",
+ "modalities": [
+  "CFP"
+ ],
+ "findings": [
+  "optic_atrophy"
+ ],
+ "text": "Definition: POAG = chronic progressive optic neuropathy with characteristic acquired optic nerve atrophy (AAO PPP) [gl_aao_poag_ppp2020]; Disc at risk: crowded disc (diameter < 1.5 mm, C/D < 0.2) in the fellow eye of 80-90% of NA-AION patients [on_naion_salvetat2023]; Late NAION discs show segmental (72%) or diffuse (28%) pallor rather than prominent cupping [on_cupping_eyebrain2021].\nCannot measure: optic disc pallor / atrophy; ISGEO diagnosis rests on both structural and functional evidence of glaucomatous optic neuropathy [gl_isgeo_foster2002_abs].",
+ "sources": [
+  {
+   "id": "gl_aao_poag_ppp2020",
+   "citation": ""
+  },
+  {
+   "id": "on_naion_salvetat2023",
+   "citation": ""
+  },
+  {
+   "id": "on_cupping_eyebrain2021",
+   "citation": ""
+  },
+  {
+   "id": "gl_isgeo_foster2002_abs",
+   "citation": ""
+  }
+ ]
+}

@@ -1,0 +1,24 @@
+{
+ "name": "rule_hr_cfp",
+ "modalities": [
+  "CFP"
+ ],
+ "findings": [
+  "hr"
+ ],
+ "text": "Definition: Wong-Mitchell mild = KWB grades 1-2; moderate = KWB 3; severe/malignant = KWB 4 [dziedziak_msm2022].\nThresholds: hem top quadrant area share >= 0.8; hemorrhage count >= 5; classifier / CLIP vote cut p >= 0.3; moderate-grade lesions (hemorrhage_count > 0) [tsukikawa_stacey_2020]; hypertensive retinopathy (tool vote) (vote_hr >= 0.3) [wong_mitchell_lancet2007].\nDifferentials: these lesions are shared by HR and DR; blood pressure / history separates them [tsukikawa_stacey_2020].\nCannot measure: no uniform tortuosity definition; image quadrants are not venous territories.",
+ "sources": [
+  {
+   "id": "dziedziak_msm2022",
+   "citation": "Dziedziak J, Zaleska-\u017bmijewska A, Szaflik JP, Cudnoch-J\u0119drzejewska A. Impact of Arterial Hypertension on the Eye: A Review of the Pathogenesis, Diagnostic Methods, and Treatment of Hypertensive"
+  },
+  {
+   "id": "tsukikawa_stacey_2020",
+   "citation": "Tsukikawa M, Stacey AW. A Review of Hypertensive Retinopathy and Chorioretinopathy. Clin Optom (Auckl). 2020;12:67-73. doi:10.2147/OPTO.S183492. PMID 32440245. PMCID PMC7211319."
+  },
+  {
+   "id": "wong_mitchell_lancet2007",
+   "citation": "Wong TY, Mitchell P. The eye in hypertension. Lancet. 2007;369(9559):425-35. doi:10.1016/S0140-6736(07)60198-6. PMID 17276782."
+  }
+ ]
+}

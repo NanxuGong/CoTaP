@@ -1,0 +1,24 @@
+{
+ "name": "rule_tilted_disc_cfp",
+ "modalities": [
+  "CFP"
+ ],
+ "findings": [
+  "tilted_disc"
+ ],
+ "text": "Definition: Post-acute AION vs glaucoma: disc cupping follows A-AION in >90% but NA-AION in only 2% [on_naion_salvetat2023].\nThresholds: ISGEO category 2: without usable VF, CDR or CDR asymmetry >99.5th percentile is sufficient structural evidence [gl_isgeo_foster2002]; ISGEO: category 1/2 require no alternative explanation for the CDR (dysplastic disc, marked anisometropia) or the VF defect [gl_isgeo_foster2002].\nDifferentials: tilted discs and disc drusen can mimic disc edema on a photograph [on_multimodal_fossataro2026].",
+ "sources": [
+  {
+   "id": "on_naion_salvetat2023",
+   "citation": ""
+  },
+  {
+   "id": "gl_isgeo_foster2002",
+   "citation": ""
+  },
+  {
+   "id": "on_multimodal_fossataro2026",
+   "citation": ""
+  }
+ ]
+}

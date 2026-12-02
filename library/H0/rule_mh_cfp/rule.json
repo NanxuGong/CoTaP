@@ -1,0 +1,20 @@
+{
+ "name": "rule_mh_cfp",
+ "modalities": [
+  "CFP"
+ ],
+ "findings": [
+  "mh"
+ ],
+ "text": "Definition: AAO MH PPP staging table: stage 2 = small full-thickness defect <400 um, often eccentric [sa2_aao_mh_ppp_2024]; AAO MH PPP staging table: stage 4 = full-thickness hole usually larger than stage 3 (>400 um) [sa2_aao_mh_ppp_2024]; AAO MH PPP: macular hole = anatomic discontinuity of the neurosensory retina at the centre of the macula/fovea [sa2_aao_mh_ppp_2024]; AAO MH PPP: macular pseudohole (ERM-related foveal configuration, no retinal defect) mimics FTMH clinically [sa2_aao_mh_ppp_2024].\nThresholds: macular hole (macular_hole_count > 0) [ds_rfmid_pachade2021].",
+ "sources": [
+  {
+   "id": "sa2_aao_mh_ppp_2024",
+   "citation": ""
+  },
+  {
+   "id": "ds_rfmid_pachade2021",
+   "citation": ""
+  }
+ ]
+}

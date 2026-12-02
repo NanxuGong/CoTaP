@@ -1,0 +1,24 @@
+{
+ "name": "rule_dr_uwf",
+ "modalities": [
+  "UWF"
+ ],
+ "findings": [
+  "dr"
+ ],
+ "text": "Definition: Level 0 \u2014 No apparent retinopathy: no abnormalities [icdr_2002_scale].\nThresholds: all probabilities AMD (uwf_disease_7class): grade 0 0.095 to 0.69, grade 1 0.018 to 0.74, grade 2 0.012 to 0.42, grade 3 0.008 to 0.028 (10-90% of training images); diabetic retinopathy (tool vote) [ico_2017].\nDifferentials: Flame haemorrhages are superficial nerve-fibre-layer haemorrhages and are not counted as blot haemorrhages [nhs_desp_grading_definitions].\nCannot measure: classifier votes only (no lesion maps); wide-field photos do not replace ophthalmoscopy.",
+ "sources": [
+  {
+   "id": "icdr_2002_scale",
+   "citation": "Global Diabetic Retinopathy Project Group (AAO). International Clinical Diabetic Retinopathy Disease Severity Scale. October 2002 (1-page PDF formerly hosted at"
+  },
+  {
+   "id": "ico_2017",
+   "citation": "International Council of Ophthalmology. ICO Guidelines for Diabetic Eye Care (Updated 2017). Copyright \u00a9 ICO January 2017. (Published version: Wong TY, Sun J, Kawasaki R, et al. Guidelines on"
+  },
+  {
+   "id": "nhs_desp_grading_definitions",
+   "citation": "NHS England. NHS Diabetic Eye Screening Programme: grading definitions for referable disease. GOV.UK guidance, first published 20 August 2024, last updated 4 December 2025."
+  }
+ ]
+}

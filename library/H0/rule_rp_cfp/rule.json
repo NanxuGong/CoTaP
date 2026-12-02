@@ -1,0 +1,28 @@
+{
+ "name": "rule_rp_cfp",
+ "modalities": [
+  "CFP"
+ ],
+ "findings": [
+  "rp"
+ ],
+ "text": "Definition: RP = inherited photoreceptor dystrophy with fundus-visible pigment deposits [ird_hamel2006_rp]; Earliest vs progressive RP fundus changes (arteriolar narrowing, dust-like pigment, then bone-spicule clumps) [ird_genereviews_nsrp].\nThresholds: classifier / CLIP vote cut p >= 0.3; retinitis pigmentosa (tool vote) (vote_rp >= 0.3) [ds_rfmid_pachade2021].\nDifferentials: inflammation, trauma, infection and drug toxicity can mimic RP [ird_genereviews_nsrp]; pigment clumps at the margin of myopic patchy atrophy can mimic RP pigment [sa2_imi_pm_ohnomatsui2021].",
+ "sources": [
+  {
+   "id": "ird_hamel2006_rp",
+   "citation": ""
+  },
+  {
+   "id": "ird_genereviews_nsrp",
+   "citation": ""
+  },
+  {
+   "id": "ds_rfmid_pachade2021",
+   "citation": ""
+  },
+  {
+   "id": "sa2_imi_pm_ohnomatsui2021",
+   "citation": ""
+  }
+ ]
+}

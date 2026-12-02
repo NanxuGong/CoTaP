@@ -1,0 +1,20 @@
+{
+ "name": "rule_amd_uwf",
+ "modalities": [
+  "UWF"
+ ],
+ "findings": [
+  "amd"
+ ],
+ "text": "Definition: Classic CFP definition of GA (>=175 um sharply delineated hypopigmentation with visible choroidal vessels), as cited by CAM [sa2_cam3_sadda2018].\nThresholds: probability (uwf_multi_disease): amd absent 0.042 to 0.078, amd present 0.065 to 0.68 (10-90% of training images); AMD (tool vote) [sa2_conan_spaide2020].\nDifferentials: CONAN definition of AMD: age >50 and not secondary to myopia, CSC, IRD, uveitis, trauma [sa2_conan_spaide2020].\nCannot measure: classifier votes only (no lesion maps); wide-field photos do not replace ophthalmoscopy.",
+ "sources": [
+  {
+   "id": "sa2_cam3_sadda2018",
+   "citation": ""
+  },
+  {
+   "id": "sa2_conan_spaide2020",
+   "citation": ""
+  }
+ ]
+}

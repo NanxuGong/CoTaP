@@ -1,0 +1,16 @@
+{
+ "name": "rule_normal_cfp",
+ "modalities": [
+  "CFP"
+ ],
+ "findings": [
+  "normal"
+ ],
+ "text": "Definition: JSIEC reference description of a normal fundus photograph [ds_jsiec_cen2021_supp].",
+ "sources": [
+  {
+   "id": "ds_jsiec_cen2021_supp",
+   "citation": ""
+  }
+ ]
+}

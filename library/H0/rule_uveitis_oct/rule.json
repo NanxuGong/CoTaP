@@ -1,0 +1,24 @@
+{
+ "name": "rule_uveitis_oct",
+ "modalities": [
+  "OCT"
+ ],
+ "findings": [
+  "uveitis"
+ ],
+ "text": "Definition: Early-stage VKH: bilateral choroiditis with multiple serous retinal detachments, sometimes bullous [inf_sun_vkh2021]; MUV consensus: active VKH supported by bilateral multifocal serous RDs + disc hyperaemia on CFP; multiloculated SRF + choroidal thickening on OCT [inf_muv_vkh2026].\nThresholds: SUN Table 3 criterion 1 ('evidence of Harada disease'): serous RD plus multiloculated FA pattern and/or septae on OCT [inf_sun_vkh2021].\nDifferentials: SRF occurs in CSC, nAMD and VKH; RPE bulge favours CSC, RPE folds VKH [inf_vkh_csc_lin2014].",
+ "sources": [
+  {
+   "id": "inf_sun_vkh2021",
+   "citation": ""
+  },
+  {
+   "id": "inf_muv_vkh2026",
+   "citation": ""
+  },
+  {
+   "id": "inf_vkh_csc_lin2014",
+   "citation": ""
+  }
+ ]
+}

@@ -1,0 +1,20 @@
+{
+ "name": "rule_vascular_other_uwf",
+ "modalities": [
+  "UWF"
+ ],
+ "findings": [
+  "vascular_other"
+ ],
+ "text": "Definition: Long-standing BRVO: minimal intraretinal blood, resolved cotton-wool spots, mild residual venous tortuosity and collateral vessels next to the affected area; co [aao_ppp_rvo_2026].\nDifferentials: DR and RVO votes together: hemorrhages clustered in one sector suggest RVO [nhs_desp_grading_definitions]; A cluster of haemorrhages/microaneurysms in one or more quadrants can indicate BRVO/hemi-RVO/CRVO and should be considered before grading severe; collaterals fr [nhs_desp_grading_definitions].",
+ "sources": [
+  {
+   "id": "aao_ppp_rvo_2026",
+   "citation": "Kovach JL, Bailey ST, Kim SJ, Lim JI, Vemulakonda GA, Ying GS, Flaxel CJ; AAO Preferred Practice Pattern Retina/Vitreous Committee. Retinal Vein Occlusions Preferred Practice Pattern\u00ae. Ophthalmology"
+  },
+  {
+   "id": "nhs_desp_grading_definitions",
+   "citation": "NHS England. NHS Diabetic Eye Screening Programme: grading definitions for referable disease. GOV.UK guidance, first published 20 August 2024, last updated 4 December 2025."
+  }
+ ]
+}

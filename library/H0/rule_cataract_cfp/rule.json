@@ -1,0 +1,24 @@
+{
+ "name": "rule_cataract_cfp",
+ "modalities": [
+  "CFP"
+ ],
+ "findings": [
+  "cataract"
+ ],
+ "text": "Definition: Cataract definition (AAO PPP 2021) [aao_ppp_cataract]; Main cataract types; nuclear = central opacification/discoloration [aao_ppp_cataract].\nThresholds: classifier / CLIP vote cut p >= 0.3; media haze / cataract (tool vote) (vote_cataract >= 0.3) [ds_rfmid_pachade2021].\nDifferentials: PVD floaters: blood, vitreous collagen condensations, Weiss ring [aao_ppp_pvd_breaks_lattice].\nCannot measure: most of these diseases have no image-only diagnostic standard; statuses are votes; Dense cataract/media opacity can preclude visualization of the posterior segment [aao_ppp_cataract].",
+ "sources": [
+  {
+   "id": "aao_ppp_cataract",
+   "citation": ""
+  },
+  {
+   "id": "ds_rfmid_pachade2021",
+   "citation": ""
+  },
+  {
+   "id": "aao_ppp_pvd_breaks_lattice",
+   "citation": ""
+  }
+ ]
+}

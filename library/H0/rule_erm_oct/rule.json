@@ -1,0 +1,24 @@
+{
+ "name": "rule_erm_oct",
+ "modalities": [
+  "OCT"
+ ],
+ "findings": [
+  "erm"
+ ],
+ "text": "Definition: IVMTS: VMT = anomalous PVD with foveal distortion; focal <=1500 um vs broad >1500 um attachment [sa2_ivmts_duker2013]; AAO ERM/VMT PPP: ERMs are sheet-like structures on the inner surface of the neurosensory retina [sa2_aao_erm_vmt_ppp_2024]; AAO ERM/VMT PPP: ERM on OCT = hyperreflective, sometimes irregular layer on the inner retinal surface, usually adherent [sa2_aao_erm_vmt_ppp_2024].\nThresholds: epiretinal membrane (FMUE vote) [sa2_aao_erm_vmt_ppp_2024].\nDifferentials: lamellar hole, pseudohole, CME, CSC mimic a macular hole [sa2_aao_mh_ppp_2024].",
+ "sources": [
+  {
+   "id": "sa2_ivmts_duker2013",
+   "citation": ""
+  },
+  {
+   "id": "sa2_aao_erm_vmt_ppp_2024",
+   "citation": ""
+  },
+  {
+   "id": "sa2_aao_mh_ppp_2024",
+   "citation": ""
+  }
+ ]
+}

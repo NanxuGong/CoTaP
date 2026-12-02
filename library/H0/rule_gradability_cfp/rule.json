@@ -1,0 +1,20 @@
+{
+ "name": "rule_gradability_cfp",
+ "modalities": [
+  "CFP"
+ ],
+ "findings": [
+  "gradability"
+ ],
+ "text": "Thresholds: adequate by EFIQA [nhs_desp_image_quality]; adequate by EyeQ [nhs_desp_image_quality]; fovea in field [nhs_desp_image_quality]; optic disc in field [scottish_drs_2007].\nDifferentials: quality reject: visible referable features are still graded [nhs_desp_image_quality]; both reject: an inadequate image with only no/mild findings is ungradable (U) in the NHS scheme [nhs_desp_image_quality].\nCannot measure: tool classes Good/Usable/Reject are not the NHS criteria; 3rd-generation macular vessels; two-field image set.",
+ "sources": [
+  {
+   "id": "nhs_desp_image_quality",
+   "citation": "NHS England. Diabetic eye screening: guidance on fundus image quality and when adequate images cannot be taken. GOV.UK guidance, first published 27 August 2021, last updated 11 March 2026."
+  },
+  {
+   "id": "scottish_drs_2007",
+   "citation": "Scottish Diabetic Retinopathy Screening Collaborative. Scottish Diabetic Retinopathy Grading Scheme 2007 v1.1 (PDF, created 31 Aug 2007)."
+  }
+ ]
+}

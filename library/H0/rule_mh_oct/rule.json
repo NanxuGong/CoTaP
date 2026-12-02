@@ -1,0 +1,24 @@
+{
+ "name": "rule_mh_oct",
+ "modalities": [
+  "OCT"
+ ],
+ "findings": [
+  "mh"
+ ],
+ "text": "Definition: OCT consensus (Hubschman 2020): lamellar macular hole mandatory criteria (irregular foveal contour, cavity with undermined edges, apparent loss of foveal tissue) [sa2_lmh_hubschman2020]; AAO MH PPP staging table: stage 2 = small full-thickness defect <400 um, often eccentric [sa2_aao_mh_ppp_2024].\nThresholds: INL-OPL (oct_layer_segmentation): mh absent 5.41 to 11.5, mh present 7.8 to 17.8 (10-90% of training images); macular hole (FMUE vote) [sa2_ivmts_duker2013].\nDifferentials: lamellar hole, pseudohole, CME, CSC mimic a macular hole [sa2_aao_mh_ppp_2024].",
+ "sources": [
+  {
+   "id": "sa2_aao_mh_ppp_2024",
+   "citation": ""
+  },
+  {
+   "id": "sa2_lmh_hubschman2020",
+   "citation": ""
+  },
+  {
+   "id": "sa2_ivmts_duker2013",
+   "citation": ""
+  }
+ ]
+}

@@ -1,0 +1,32 @@
+{
+ "name": "rule_csc_oct",
+ "modalities": [
+  "OCT"
+ ],
+ "findings": [
+  "csc"
+ ],
+ "text": "Definition: APVRS/AAPPO/ARI consensus: CSC = pachychoroid-driven disorder with neurosensory retinal and/or RPE detachment; multimodal imaging essential [sa2_csc_apvrs2025_abs].\nThresholds: central serous chorioretinopathy (FMUE vote) [sa2_octid_gholami2020_arxiv].\nDifferentials: SRF occurs in CSC, nAMD and VKH; RPE bulge favours CSC, RPE folds VKH [inf_vkh_csc_lin2014]; lamellar hole, pseudohole, CME, CSC mimic a macular hole [sa2_aao_mh_ppp_2024]; CONAN definition of AMD: age >50 and not secondary to myopia, CSC, IRD, uveitis, trauma [sa2_conan_spaide2020].",
+ "sources": [
+  {
+   "id": "sa2_csc_apvrs2025_abs",
+   "citation": ""
+  },
+  {
+   "id": "sa2_octid_gholami2020_arxiv",
+   "citation": ""
+  },
+  {
+   "id": "inf_vkh_csc_lin2014",
+   "citation": ""
+  },
+  {
+   "id": "sa2_aao_mh_ppp_2024",
+   "citation": ""
+  },
+  {
+   "id": "sa2_conan_spaide2020",
+   "citation": ""
+  }
+ ]
+}

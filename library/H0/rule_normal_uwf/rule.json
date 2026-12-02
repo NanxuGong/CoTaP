@@ -1,0 +1,20 @@
+{
+ "name": "rule_normal_uwf",
+ "modalities": [
+  "UWF"
+ ],
+ "findings": [
+  "normal"
+ ],
+ "text": "Thresholds: any disease probability (uwf_multi_disease): not normal 0.57 to 0.96, normal 0.15 to 0.52 (10-90% of training images); probability (uwf_multi_disease): not normal 0.57 to 0.96, normal 0.15 to 0.52 (10-90% of training images); confidence (uwf_multi_disease): not normal 0.28 to 0.92, normal 0.11 to 0.31 (10-90% of training images); any retinal disease (tool vote) [ds_top_engelmann2022].\nDifferentials: 7-class top-1 is pathologic myopia or uveitis (not in the 8-disease label set) [ds_jsiec_cen2021].",
+ "sources": [
+  {
+   "id": "ds_top_engelmann2022",
+   "citation": ""
+  },
+  {
+   "id": "ds_jsiec_cen2021",
+   "citation": ""
+  }
+ ]
+}

@@ -1,0 +1,20 @@
+{
+ "name": "rule_myopia_cfp",
+ "modalities": [
+  "CFP"
+ ],
+ "findings": [
+  "myopia"
+ ],
+ "text": "Definition: IMI/META-PM: pathologic myopia = myopic maculopathy category >=2, or any plus lesion, or posterior staphyloma [sa2_imi_pm_ohnomatsui2021].\nThresholds: tessellated fundus (category 1) [sa2_imi_pm_ohnomatsui2021]; classifier / CLIP vote cut p >= 0.3; myopia arc angular coverage deg >= 180; disc haemorrhage (tool vote) [gl_aao_poag_ppp2020].\nDifferentials: META-PM: category 2 or higher (diffuse / patchy atrophy) meets the definition of pathologic myopia [sa2_imi_pm_ohnomatsui2021].\nCannot measure: diagnosis needs structure + function: no VF / IOP in a photo; disc pallor not measured.",
+ "sources": [
+  {
+   "id": "sa2_imi_pm_ohnomatsui2021",
+   "citation": ""
+  },
+  {
+   "id": "gl_aao_poag_ppp2020",
+   "citation": ""
+  }
+ ]
+}

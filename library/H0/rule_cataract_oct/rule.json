@@ -1,0 +1,24 @@
+{
+ "name": "rule_cataract_oct",
+ "modalities": [
+  "OCT"
+ ],
+ "findings": [
+  "cataract"
+ ],
+ "text": "Definition: Cataract definition (AAO PPP 2021) [aao_ppp_cataract]; Main cataract types; nuclear = central opacification/discoloration [aao_ppp_cataract]; Review (Clin Ophthalmol 2008): CME causes (inflammation, RVO, DR, post-cataract) and radially orientated cystoid spaces [sa2_cme_rotsos2008]; Vitreous liquefaction and collagen aggregation cause light-scattering floaters [med_floaters_milston2016_abs].\nDifferentials: intraretinal cysts: DME, RVO, uveitis, after surgery [sa2_cme_rotsos2008].",
+ "sources": [
+  {
+   "id": "aao_ppp_cataract",
+   "citation": ""
+  },
+  {
+   "id": "sa2_cme_rotsos2008",
+   "citation": ""
+  },
+  {
+   "id": "med_floaters_milston2016_abs",
+   "citation": ""
+  }
+ ]
+}

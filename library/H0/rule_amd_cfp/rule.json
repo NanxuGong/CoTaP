@@ -1,0 +1,20 @@
+{
+ "name": "rule_amd_cfp",
+ "modalities": [
+  "CFP"
+ ],
+ "findings": [
+  "amd"
+ ],
+ "text": "Definition: Beckman: no drusen/pigment = no AMD; small drusen <63 um (drupelets) = normal aging [sa2_beckman_ferris2013].\nThresholds: drusen (drusen_count > 0) [sa2_aao_amd_ppp_2024]; classifier / CLIP vote cut p >= 0.3; subretinal hemorrhage (patch_hemorrhage_count > 0) [sa2_aao_amd_ppp_2024]; disciform scar (retinal_scar_count > 0) [sa2_aao_amd_ppp_2024].\nDifferentials: small drusen (<63 um) alone are normal ageing; drusen size is not measured here [sa2_beckman_ferris2013].\nCannot measure: no micrometre scale and the macula is not localised: drusen size and position are unmeasured.",
+ "sources": [
+  {
+   "id": "sa2_beckman_ferris2013",
+   "citation": ""
+  },
+  {
+   "id": "sa2_aao_amd_ppp_2024",
+   "citation": ""
+  }
+ ]
+}

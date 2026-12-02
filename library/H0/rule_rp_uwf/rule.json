@@ -1,0 +1,16 @@
+{
+ "name": "rule_rp_uwf",
+ "modalities": [
+  "UWF"
+ ],
+ "findings": [
+  "rp"
+ ],
+ "text": "Definition: RP = inherited photoreceptor dystrophy with fundus-visible pigment deposits [ird_hamel2006_rp].\nThresholds: probability (uwf_multi_disease): rp absent 0.043 to 0.055, rp present 0.42 to 0.94 (10-90% of training images); any disease probability (uwf_multi_disease): rp absent 0.16 to 0.92, rp present 0.92 to 0.97 (10-90% of training images); probability (uwf_multi_disease): rp absent 0.16 to 0.92, rp present 0.92 to 0.97 (10-90% of training images); retinitis pigmentosa (tool vote) [ird_hamel2006_rp].",
+ "sources": [
+  {
+   "id": "ird_hamel2006_rp",
+   "citation": ""
+  }
+ ]
+}

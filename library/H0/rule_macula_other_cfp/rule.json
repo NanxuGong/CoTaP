@@ -1,0 +1,20 @@
+{
+ "name": "rule_macula_other_cfp",
+ "modalities": [
+  "CFP"
+ ],
+ "findings": [
+  "macula_other"
+ ],
+ "text": "Definition: An image with visible referable retinopathy or maculopathy is always adequate; R6 is not reported when features for R3 (referable background), R4 (PDR) or M2 ar [scottish_drs_2007].\nDifferentials: META-PM: category 2 or higher (diffuse / patchy atrophy) meets the definition of pathologic myopia [sa2_imi_pm_ohnomatsui2021].\nCannot measure: IMI: ~90% of tessellation-only eyes have axial length <26 mm; tessellation not seen beyond 31 mm (advanced maculopathy instead) [sa2_imi_pm_ohnomatsui2021].",
+ "sources": [
+  {
+   "id": "scottish_drs_2007",
+   "citation": "Scottish Diabetic Retinopathy Screening Collaborative. Scottish Diabetic Retinopathy Grading Scheme 2007 v1.1 (PDF, created 31 Aug 2007)."
+  },
+  {
+   "id": "sa2_imi_pm_ohnomatsui2021",
+   "citation": ""
+  }
+ ]
+}

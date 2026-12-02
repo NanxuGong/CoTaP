@@ -1,0 +1,40 @@
+# CoTaP with a Qwen3.5-4B policy and Claude Sonnet 5.5 optimizers.
+# ${COTAP_DATA}: data root (datasets, tool cache, evidence); ${COTAP_REPO}: repository root.
+run_dir: ${COTAP_REPO}/runs/cotap_qwen35_4b
+pool: ${COTAP_DATA}/datasets/pool/pool.parquet
+h0: ${COTAP_REPO}/library/H0
+dev_questions: ${COTAP_DATA}/datasets/pool/dev_questions.jsonl
+
+# fixed question set: 2400 training questions = 48 questions x 50 steps, one pass over train.jsonl;
+# the validation questions are answered before every step and after the last update
+question_set: ${COTAP_DATA}/datasets/questions
+seed: 1
+steps: 50
+batch: 48
+rollouts: 8
+save_freq: 1
+val_every: 1
+max_batched_tokens: 2048
+
+# optimizer LLM (Anthropic API; set ANTHROPIC_API_KEY)
+llm_model: claude-sonnet-5-5
+llm_effort: high
+llm_max_tokens: 64000
+llm_refusal_fallback: true
+
+# tool optimizer gate: gate set and sampled answers per question and library (a candidate is adopted when its net gain on the target type is above 0)
+valset: ${COTAP_DATA}/datasets/questions/gate.jsonl
+evidence: ${COTAP_DATA}/evidence/train_evidence.jsonl
+gate_samples: 4
+gate_workers: 64
+boundary_wait_s: 1200
+
+# pilot rollouts written by the policy optimizer
+pilot_max_per_question: 4
+pilot_max_per_step: 48
+pilot_request_timeout_s: 300
+pilot_stage_deadline_s: 900
+pilot_expand: true
+pilot_shaping_gamma: 0.1
+pilot_echo_mask: true
+pilot_no_mention: true

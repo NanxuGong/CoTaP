@@ -1,0 +1,16 @@
+{
+ "name": "rule_mh_uwf",
+ "modalities": [
+  "UWF"
+ ],
+ "findings": [
+  "mh"
+ ],
+ "text": "Definition: AAO MH PPP: macular hole = anatomic discontinuity of the neurosensory retina at the centre of the macula/fovea [sa2_aao_mh_ppp_2024].\nThresholds: probability (uwf_multi_disease): mh absent 0.054 to 0.077, mh present 0.062 to 0.087 (10-90% of training images); probability (uwf_multi_disease): mh absent 0.049 to 0.1, mh present 0.064 to 0.15 (10-90% of training images); probability (uwf_multi_disease): mh absent 0.053 to 0.14, mh present 0.064 to 0.28 (10-90% of training images).\nCannot measure: macular hole.",
+ "sources": [
+  {
+   "id": "sa2_aao_mh_ppp_2024",
+   "citation": ""
+  }
+ ]
+}

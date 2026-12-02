@@ -1,0 +1,20 @@
+{
+ "name": "rule_erm_cfp",
+ "modalities": [
+  "CFP"
+ ],
+ "findings": [
+  "erm"
+ ],
+ "text": "Definition: AAO ERM/VMT PPP: ERMs are sheet-like structures on the inner surface of the neurosensory retina [sa2_aao_erm_vmt_ppp_2024]; AAO ERM/VMT PPP: typical ERM = thin translucent cellophane-like membrane; retina beneath may appear normal [sa2_aao_erm_vmt_ppp_2024]; AAO ERM/VMT PPP: contracting ERM causes retinal folds, vessel traction, macular ectopia, loss of foveal depression, cysts, lamellar or full-thickness hole [sa2_aao_erm_vmt_ppp_2024].\nThresholds: epiretinal membrane (epiretinal_membrane_count > 0) [ds_rfmid_pachade2021].",
+ "sources": [
+  {
+   "id": "sa2_aao_erm_vmt_ppp_2024",
+   "citation": ""
+  },
+  {
+   "id": "ds_rfmid_pachade2021",
+   "citation": ""
+  }
+ ]
+}

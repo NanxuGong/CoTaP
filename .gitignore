@@ -1,0 +1,10 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+/runs/
+/eval_out/
+/data/
+/models/
+*.log
+*.tmp
+.venv/

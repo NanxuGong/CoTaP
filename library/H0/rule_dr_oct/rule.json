@@ -1,0 +1,20 @@
+{
+ "name": "rule_dr_oct",
+ "modalities": [
+  "OCT"
+ ],
+ "findings": [
+  "dr"
+ ],
+ "text": "Definition: Level 0 \u2014 No apparent retinopathy: no abnormalities [icdr_2002_scale]; Level 1 \u2014 Mild NPDR: microaneurysms only (at least 1 microaneurysm and less than moderate NPDR) [icdr_2002_scale]; Level 2 \u2014 Moderate NPDR: more than just microaneurysms but less than severe NPDR; ICO gives examples of the 'other signs': dot and blot hemorrhages, hard exudat [icdr_2002_scale].\nThresholds: probabilities DME (oct_fmue_16class): dr absent 0 to 0, dr present 0.65 to 0.87 (10-90% of training images).\nDifferentials: intraretinal cysts: DME, RVO, uveitis, after surgery [sa2_cme_rotsos2008].",
+ "sources": [
+  {
+   "id": "icdr_2002_scale",
+   "citation": "Global Diabetic Retinopathy Project Group (AAO). International Clinical Diabetic Retinopathy Disease Severity Scale. October 2002 (1-page PDF formerly hosted at"
+  },
+  {
+   "id": "sa2_cme_rotsos2008",
+   "citation": ""
+  }
+ ]
+}

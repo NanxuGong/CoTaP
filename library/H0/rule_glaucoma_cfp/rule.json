@@ -1,0 +1,28 @@
+{
+ "name": "rule_glaucoma_cfp",
+ "modalities": [
+  "CFP"
+ ],
+ "findings": [
+  "glaucoma"
+ ],
+ "text": "Definition: POAG = irreversible disease causing optic nerve rim and RNFL loss with related VF defects (EGS) [gl_egs_tgg5_2021].\nThresholds: vCDR > 0.73 (97.5th pct, Netherlands) [gl_isgeo_foster2002]; vCDR > 0.55 (97.5th pct, Shanghai) [gl_isgeo_via_pudong2015]; classifier / CLIP vote cut p >= 0.3; glaucoma (tool vote) (vote_glaucoma >= 0.3) [gl_aao_poag_ppp2020].\nDifferentials: abnormal for one population norm only; ISGEO: cut-offs do not transfer [gl_isgeo_foster2002].\nCannot measure: diagnosis needs structure + function: no VF / IOP in a photo; disc pallor not measured.",
+ "sources": [
+  {
+   "id": "gl_egs_tgg5_2021",
+   "citation": ""
+  },
+  {
+   "id": "gl_isgeo_foster2002",
+   "citation": ""
+  },
+  {
+   "id": "gl_isgeo_via_pudong2015",
+   "citation": ""
+  },
+  {
+   "id": "gl_aao_poag_ppp2020",
+   "citation": ""
+  }
+ ]
+}

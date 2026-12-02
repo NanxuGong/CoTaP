@@ -1,0 +1,24 @@
+{
+ "name": "rule_rd_cfp",
+ "modalities": [
+  "CFP"
+ ],
+ "findings": [
+  "rd"
+ ],
+ "text": "Definition: SUN early-stage VKH cases: exudative RD 94%, choroiditis without RD 6%, sunset glow 2% [inf_sun_vkh2021]; SUN late-stage VKH cases: exudative RD 8%, sunset glow fundus 86% [inf_sun_vkh2021].\nThresholds: classifier / CLIP vote cut p >= 0.3; retinal detachment (tool vote) (vote_rd >= 0.3) [ds_jsiec_cen2021_supp]; SUN Table 3 criterion 1 ('evidence of Harada disease'): serous RD plus multiloculated FA pattern and/or septae on OCT [inf_sun_vkh2021].\nDifferentials: CSC and VKH both detach the retina serously; OCT septa / RPE folds favour VKH [ds_jsiec_cen2021].",
+ "sources": [
+  {
+   "id": "inf_sun_vkh2021",
+   "citation": ""
+  },
+  {
+   "id": "ds_jsiec_cen2021_supp",
+   "citation": ""
+  },
+  {
+   "id": "ds_jsiec_cen2021",
+   "citation": ""
+  }
+ ]
+}
